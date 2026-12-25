@@ -1,0 +1,18 @@
+# Keep this repository documentation and screenshots only.
+*.exe
+*.zip
+*.msi
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+.venv/
+__pycache__/
+.otak/
+node_modules/
+dist/
+build/
+config.local.*

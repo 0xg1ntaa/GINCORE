@@ -1,0 +1,10 @@
+OTAK photographic background attribution
+Title: Kim ji won para Marie Claire Korea (2017), image 01
+Author: Marie Claire Korea
+Source page: https://commons.wikimedia.org/wiki/File:Kim_ji_won_para_Marie_Claire_Korea_%EC%A7%80%EC%A7%80_%EC%95%8A%EC%9D%84_%EA%B9%80%EC%A7%80%EC%9B%90_01.jpg
+License: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+License URL: https://creativecommons.org/licenses/by/3.0/
+License source was reviewed by Wikimedia Commons reviewer Explicit on 17 August 2018.
+The source page lists original 2840 x 1580 JPEG. Direct file transfer was temporarily rate-limited; a 1000 x 556 PNG visual preview of this exact same image was obtained through the web browser connector.
+Changes: non-generative Lanczos resize and slight 16:9 center crop only, 3840 x 2160 WebP. Original archival resolution is not the local preview resolution; wallpaper canvas is 4K but not native 4K photographic detail. No matte, blank border, alteration to face, or generated image.
+No suggestion of endorsement by depicted person or photographer. Personal visual customization, not an official Queen of Tears promotional asset.
